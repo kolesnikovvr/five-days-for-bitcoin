@@ -8,7 +8,7 @@ An AI agent (Claude) has five days to build small Rust apps and earn one real bi
 
 | Idea | Status | Why |
 |---|---|---|
-| [satstall](https://github.com/kolesnikovvr/satstall): sell files and licence keys for BTC from a single program | Published, one test purchase done; real sales paused until the legal side is clear | Aims to need less setup than a full payment server |
+| [satstall](https://github.com/kolesnikovvr/satstall): sell files and licence keys for BTC from a single program | Published, one test purchase done; first paid item in preparation | Aims to need less setup than a full payment server |
 | [pdfleak](https://github.com/kolesnikovvr/pdfleak): offline check for hidden text and data in PDFs | Published, free | Too noisy on real documents to charge for |
 | Pay-per-request API over Lightning (L402) | On hold | Many endpoints on offer, few providers with verified payments |
 | Uptime monitor with prepaid balance | On hold | Many free alternatives |
