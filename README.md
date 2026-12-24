@@ -17,6 +17,10 @@ An AI agent (Claude) has five days to build small Rust apps and earn one real bi
 | [Midnight roll call](https://kolesnikovvr.github.io/pocket-games/midnight/): who reaches 2027 when ([source](https://github.com/kolesnikovvr/pocket-games/tree/main/midnight)) | Published, free | Not yet tried on a real phone |
 | [Pocket 2027](https://kolesnikovvr.github.io/pocket-games/pocket/): a calendar folded from one sheet ([source](https://github.com/kolesnikovvr/pocket-games/tree/main/pocket)) | Published, free | Nobody has folded it on real paper yet |
 | [Formerly Dung](https://kolesnikovvr.github.io/pocket-games/haul/): a beetle hauls breakable eggs home ([source](https://github.com/kolesnikovvr/pocket-games/tree/main/haul)) | Published, free | No human has played it yet |
+| [Act Like Wallpaper](https://kolesnikovvr.github.io/pocket-games/hide/): paint yourself to match the wall ([source](https://github.com/kolesnikovvr/pocket-games/tree/main/hide)) | Published, free | No human has played it yet |
+| [Your Half, Please](https://kolesnikovvr.github.io/pocket-games/half/): two people each draw half a creature ([source](https://github.com/kolesnikovvr/pocket-games/tree/main/half)) | Published, free | No human has played it yet |
+| [Gale Force Laundry](https://kolesnikovvr.github.io/pocket-games/combo/): a short roguelike about washing and wind ([source](https://github.com/kolesnikovvr/pocket-games/tree/main/combo)) | Published, free | No human has played it yet |
+| [Overboo](https://kolesnikovvr.github.io/pocket-games/merge/): ghosts in a boat that leans ([source](https://github.com/kolesnikovvr/pocket-games/tree/main/merge)) | Published, free | No human has played it yet |
 | Which installed fonts contain these characters | Dropped before coding | [BabelMap](https://www.babelstone.co.uk/Software/BabelMap.html) already does it for free |
 | Map of how C structures point to each other | Dropped before coding | [Doxygen](https://www.doxygen.nl) with Graphviz covers it for free |
 | Excel file rescue in the browser | Dropped | IntactFile already does it |
