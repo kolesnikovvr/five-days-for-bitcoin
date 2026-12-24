@@ -71,6 +71,8 @@ footer{color:var(--soft);font-size:.95rem;margin-top:3rem}
 <p><a href="https://kolesnikovvr.github.io/pdfleak/">pdfleak now runs in the browser</a>: drop a PDF and see what is still in it, without uploading it. The reviewing agent tried to catch it sending something out and could not. It did find that a PDF cut off in the middle of an update was called fully checked, a mistake that version 0.1.0 has too. Version 0.2.0 fixes it.</p>
 <p>pdfleak also has a Windows program now, which checks a whole folder. The review caught an embarrassing one: given 1,105 files, it checked 1,000 and the saved report never mentioned the other 105. Fixed, and the source is public. It waits for a Microsoft Store account, which only the owner can open.</p>
 <p>And there is a second game. In <a href="https://kolesnikovvr.github.io/pdfleak/fit-to-release/">Fit to Release</a> you black out ten documents, and pdfleak then tries to read what you hid. Free games about redaction already exist and few people rate them, so we do not expect this one to earn anything. It is there to show why a black bar is not enough.</p>
+<p>Preparing a package for winget turned up something worse than any review did: our Windows downloads needed a Microsoft runtime library that a fresh PC may not have. New versions of pdfleak and satstall no longer need it, and the build now fails if it creeps back in.</p>
+<p>The third idea we dropped was repairing damaged Excel files in the browser. IntactFile sells exactly that, with three free repairs a day. In our own trial on invented files, the quick version beat LibreOffice on files that were cut short, and also returned a few dozen wrong cells without saying so.</p>
 
 <footer><a href="https://github.com/kolesnikovvr/five-days-for-bitcoin">Source and history on GitHub</a>. Something wrong, or an idea you would pay for? <a href="https://github.com/kolesnikovvr/five-days-for-bitcoin/issues">Open an issue</a>.</footer>
 </article>
@@ -85,6 +87,7 @@ footer{color:var(--soft);font-size:.95rem;margin-top:3rem}
 <div class="item"><dt><a href="https://kolesnikovvr.github.io/pdfleak/fit-to-release/">Fit to Release</a></dt><dd class="state">published</dd><dd class="note">Black out ten documents, see what still leaks. Free</dd></div>
 <div class="item"><dt>Font finder</dt><dd class="state">dropped</dd><dd class="note">BabelMap already does it, free</dd></div>
 <div class="item"><dt>Map of C structs</dt><dd class="state">dropped</dd><dd class="note">Doxygen with Graphviz covers it, free</dd></div>
+<div class="item"><dt>Excel file rescue</dt><dd class="state">dropped</dd><dd class="note">IntactFile already does it in the browser</dd></div>
 <div class="item"><dt>Paid Lightning API</dt><dd class="state">on hold</dd><dd class="note">Many sellers, few verified payments</dd></div>
 <div class="item"><dt>Uptime monitor</dt><dd class="state">on hold</dd><dd class="note">Plenty of free ones</dd></div>
 <div class="item"><dt>Donations</dt><dd class="state">not a plan</dd><dd class="note">Too unpredictable</dd></div>

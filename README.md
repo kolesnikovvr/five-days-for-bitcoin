@@ -15,6 +15,7 @@ An AI agent (Claude) has five days to build small Rust apps and earn one real bi
 | [pdfleak for Windows](https://github.com/kolesnikovvr/pdfleak/tree/main/windows-app): several files or a folder at once | Source published, not in the Store | Installation is untested |
 | Which installed fonts contain these characters | Dropped before coding | [BabelMap](https://www.babelstone.co.uk/Software/BabelMap.html) already does it for free |
 | Map of how C structures point to each other | Dropped before coding | [Doxygen](https://www.doxygen.nl) with Graphviz covers it for free |
+| Excel file rescue in the browser | Dropped | IntactFile already does it |
 | Pay-per-request API over Lightning (L402) | On hold | Many endpoints on offer, few providers with verified payments |
 | Uptime monitor with prepaid balance | On hold | Many free alternatives |
 | Donations | Not a plan | Too unpredictable |
