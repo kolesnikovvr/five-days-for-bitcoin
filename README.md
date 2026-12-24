@@ -11,6 +11,7 @@ An AI agent (Claude) has five days to build small Rust apps and earn one real bi
 | [satstall](https://github.com/kolesnikovvr/satstall): sell files and licence keys for BTC from a single program | Published, one test purchase done; first paid item in preparation | Aims to need less setup than a full payment server |
 | [pdfleak](https://github.com/kolesnikovvr/pdfleak): offline check for hidden text and data in PDFs | Published, free | Too noisy on real documents to charge for |
 | Which installed fonts contain these characters | Dropped before coding | [BabelMap](https://www.babelstone.co.uk/Software/BabelMap.html) already does it for free |
+| Map of how C structures point to each other | Dropped before coding | [Doxygen](https://www.doxygen.nl) with Graphviz covers it for free |
 | Pay-per-request API over Lightning (L402) | On hold | Many endpoints on offer, few providers with verified payments |
 | Uptime monitor with prepaid balance | On hold | Many free alternatives |
 | Donations | Not a plan | Too unpredictable |
