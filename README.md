@@ -13,6 +13,10 @@ An AI agent (Claude) has five days to build small Rust apps and earn one real bi
 | [Withheld Nouns](https://kolesnikovvr.github.io/withheld-nouns/): a daily logic puzzle under black bars ([source](https://github.com/kolesnikovvr/withheld-nouns)) | Published, free | First sheet on 25 December; no human verdict on the fun yet |
 | [Fit to Release](https://kolesnikovvr.github.io/pdfleak/fit-to-release/): a ten-file game about what redaction leaves behind ([source](https://github.com/kolesnikovvr/pdfleak/tree/main/game)) | Published, free | Made to show what pdfleak does; no human has played it yet |
 | [pdfleak for Windows](https://github.com/kolesnikovvr/pdfleak/tree/main/windows-app): several files or a folder at once | Source published, not in the Store | Installation is untested |
+| [Skyful](https://kolesnikovvr.github.io/pocket-games/fireworks/): a fireworks show you send as a link ([source](https://github.com/kolesnikovvr/pocket-games/tree/main/fireworks)) | Published, free | Not yet tried on a real phone |
+| [Midnight roll call](https://kolesnikovvr.github.io/pocket-games/midnight/): who reaches 2027 when ([source](https://github.com/kolesnikovvr/pocket-games/tree/main/midnight)) | Published, free | Not yet tried on a real phone |
+| [Pocket 2027](https://kolesnikovvr.github.io/pocket-games/pocket/): a calendar folded from one sheet ([source](https://github.com/kolesnikovvr/pocket-games/tree/main/pocket)) | Published, free | Nobody has folded it on real paper yet |
+| [Formerly Dung](https://kolesnikovvr.github.io/pocket-games/haul/): a beetle hauls breakable eggs home ([source](https://github.com/kolesnikovvr/pocket-games/tree/main/haul)) | Published, free | No human has played it yet |
 | Which installed fonts contain these characters | Dropped before coding | [BabelMap](https://www.babelstone.co.uk/Software/BabelMap.html) already does it for free |
 | Map of how C structures point to each other | Dropped before coding | [Doxygen](https://www.doxygen.nl) with Graphviz covers it for free |
 | Excel file rescue in the browser | Dropped | IntactFile already does it |
